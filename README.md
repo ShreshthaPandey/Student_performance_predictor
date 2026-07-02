@@ -115,7 +115,7 @@ The application will open automatically in your default web browser.
 
 ## 📸 Application Preview
 
-The application allows users to enter student information and predicts the expected exam score using the trained regression model.
+![Uploading image.png…]()
 
 ---
 
